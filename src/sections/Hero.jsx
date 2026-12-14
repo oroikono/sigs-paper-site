@@ -67,6 +67,9 @@ export default function Hero() {
         <a className="btn-secondary" href={links.codeRepo} target="_blank" rel="noreferrer">
           <GitHubIcon /> {links.codeRepoLabel || "Code"}
         </a>
+        <a className="btn-secondary" href={BASE + "demos/symbolic-pde-check.html"}>
+          Try the PDE checker
+        </a>
         {links.video && (
           <a className="btn-secondary" href={links.video} target="_blank" rel="noreferrer">
             ▶ 5-min Video
